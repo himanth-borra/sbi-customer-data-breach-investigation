@@ -27,11 +27,6 @@ On 11 December 2026, Maharashtra Cyber's arrest of a 20-year-old BCA student fro
 | Person named in reporting | Mohammed Ansil, alleged alias `drazexx` |
 | Status | Allegations; no conviction implied |
 
-## Incident records
-
-- [eMudhra Intermediate CA Key-Generation Incident — October 2026](incidents/emudhra/README.md)
-- [eMudhra PKI/SOC Defensive Notes](incidents/emudhra/soc-defensive-notes.md)
-
 ## Repository contents
 
 - [Timeline](docs/timeline.md)
