@@ -1,0 +1,16 @@
+# Keep sensitive incident material out of Git
+*.pcap
+*.mem
+*.raw
+*.dd
+*.E01
+*.sqlite
+*.db
+*.csv
+*.jsonl
+.env
+*.key
+*.pem
+secrets/
+customer-data/
+leaked-data/
